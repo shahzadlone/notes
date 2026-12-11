@@ -13,3 +13,6 @@ Some entries start with a question; others start with a command I know I’ll fo
 
 **[GitHub agent permissions](shelf/github/agent-permissions.md)**  
 A reusable token setup for issues, reviews, pushes, and CI. Includes the prefilled GitHub form and a guide to what needs a separate credential.
+
+**[Bay sandbox experiments](experiments/bay/README.md)**  
+Ten trials comparing isolation, session continuity and recovery for coding agents, with measured results, rerun procedures and links to the separate Bay and Session Map projects.

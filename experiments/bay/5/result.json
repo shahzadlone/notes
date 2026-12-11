@@ -1,0 +1,95 @@
+{
+  "backend": "5",
+  "target": {
+    "projects": 50,
+    "active": 25
+  },
+  "measurements": {
+    "fresh": {
+      "requested": 25,
+      "launched": 25,
+      "observed": 25,
+      "correct_assistant_replies": 10,
+      "timeout_seconds": 180,
+      "wall_seconds": 77.278,
+      "p50_observed_seconds": 41.627,
+      "p95_observed_seconds": 74.787,
+      "peak_scope_MiB": 16384.2,
+      "scope_cpu_seconds": 178.809202,
+      "host_busy_pct": 38.04,
+      "min_host_available_MiB": 9601,
+      "socket_removed_on_stop": true,
+      "server_exit": 0,
+      "error": null,
+      "verified_guest_omp_cwds": 25
+    },
+    "continue": {
+      "requested": 25,
+      "launched": 25,
+      "observed": 25,
+      "correct_assistant_replies": 24,
+      "timeout_seconds": 180,
+      "wall_seconds": 77.516,
+      "p50_observed_seconds": 39.677,
+      "p95_observed_seconds": 74.788,
+      "peak_scope_MiB": 16385.1,
+      "scope_cpu_seconds": 146.968492,
+      "host_busy_pct": 35.24,
+      "min_host_available_MiB": 9573,
+      "socket_removed_on_stop": true,
+      "server_exit": 0,
+      "error": null,
+      "verified_guest_omp_cwds": 25
+    },
+    "migrated": {
+      "requested": 25,
+      "launched": 25,
+      "observed": 25,
+      "correct_assistant_replies": 8,
+      "timeout_seconds": 180,
+      "wall_seconds": 77.538,
+      "p50_observed_seconds": 39.677,
+      "p95_observed_seconds": 74.789,
+      "peak_scope_MiB": 16384.3,
+      "scope_cpu_seconds": 156.251535,
+      "host_busy_pct": 36.75,
+      "min_host_available_MiB": 9671,
+      "socket_removed_on_stop": true,
+      "server_exit": 0,
+      "error": null,
+      "verified_guest_omp_cwds": 25
+    }
+  },
+  "old_init_slots": 50,
+  "new_import_slots": 50,
+  "old_export_slots": 50,
+  "continue_matching_origin_ids": 25,
+  "migrated_matching_origin_ids": 25,
+  "elapsed_seconds": 617.985,
+  "max_cgroup_memory_peak_mib": 16389.4,
+  "unit_memory_events_end": "low 0\nhigh 263242\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0",
+  "failed_steps": [
+    {
+      "phase": "old",
+      "slot": 0,
+      "action": "template",
+      "returncode": 1,
+      "log": "old-0-template.log"
+    },
+    {
+      "phase": "old",
+      "slot": 16,
+      "action": "init",
+      "returncode": 2,
+      "log": "old-16-init.log"
+    },
+    {
+      "phase": "old",
+      "slot": 15,
+      "action": "init",
+      "returncode": 2,
+      "log": "old-15-init.log"
+    }
+  ],
+  "full_lifecycle_demonstrated": true
+}

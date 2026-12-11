@@ -1,0 +1,10 @@
+{
+  "sha": "08b89af151af03fd58f215de5f776412a35684e8",
+  "commit": {
+    "committer": "2026-12-09T23:12:18Z",
+    "message": "chore(main): release embed 0.32.0",
+    "verified": false,
+    "reason": "unsigned"
+  },
+  "html_url": "https://github.com/e2b-dev/runtime/commit/08b89af151af03fd58f215de5f776412a35684e8"
+}

@@ -1,0 +1,12 @@
+providers:
+  bench:
+    api: openai-completions
+    baseUrl: http://127.0.0.1:28746/v1
+    apiKey: local-benchmark-no-credential
+    models:
+      - id: qwen
+        name: Local Qwen2.5-Coder-0.5B-Instruct Q4_K_M
+        contextWindow: 8192
+        maxTokens: 64
+        reasoning: false
+        input: [text]

@@ -1,0 +1,17 @@
+# 3 — raw microsandbox, per-project VMs
+
+**Procedure, not a success claim.** Run after 2 is closed. `observations/` is the measurement record. A CLI installation, bundled source, registered sandbox, running guest, simultaneous interactive agent, persisted answer and restored conversation are separate milestones.
+
+```sh
+bash experiments/3/install.sh >experiments/3/install.log 2>&1
+bash experiments/3/prepare.sh >experiments/3/prepare.log 2>&1
+bash experiments/3/launch.sh 3
+```
+
+Preparation verified the upstream SHA-256 and GitHub asset digest for `microsandbox-linux-x86_64.tar.gz` (v0.8.4, `1061fdaff3012ce365ba9bbaf2efeb065d2f0eb9666e4e91253412f9b18533c0`). No host package install or Docker access. `prepare.sh` records exact commands, pack hashes, release URL and pinned Alpine 3.23.8 digest. An ordinary Docker-save-format tar constructed from that base + a lab layer was successfully imported with `msb image load`. Input git bundle is HEAD plus its branch, not ancillary refs or developer credentials. Every actual clone materializes a worktree and its own .git database/history; origin reset to the public URL. Pinned HEAD and untracked `.bench-local` distinguish code from non-Git local work.
+
+The driver (`trial.py`, `backend.sh`, `inside.sh`) wraps `msb create --pull never`/`exec -t`/`stop`/`start`, a separate scoped Herdr per stage, then `msb snap create --sandbox NAME -o ARCHIVE` → `msb create --from-snapshot ARCHIVE --name NAME` in an empty destination `MSB_HOME`. Original and new have separate image caches, runtime homes and model sockets. No repo or host home bind. `--no-net` plus one explicit AF_VSOCK route to a **model-only** Unix listener; `socat` in the guest binds guest loopback. No SSH agent, desktop bus or Docker socket. This is model-only operation, **not** absolute offline operation. Disk-only migration captures closed state, not live processes or RAM. Offline import is tried without the base image first and retried with an explicitly copied image tar only if needed. Current host, matching architecture/runtime, preserved guest path: never a second physical laptop.
+
+`launch.sh` names a transient unit, strips the environment and bounds its memory (18 GiB max, 16 GiB high, no swap), aggregate CPU and process count. Guest target 576 MiB/1 vCPU; 50 enrolled stopped VMs, up to 25 active, 5 GiB host reserve. A separate pilot and repeatedly checked real host headroom precede the wave; per-project answers and scope metrics are distinct from the shared inference server. Observer reads only the guest's synthetic `~/.omp/agent/sessions/*.jsonl` tree, checks roles and turns, captures live guest `/proc` cwd, and saves original transcript headers to compare IDs. Exported guest state is trusted development data; the integrity tests here do not establish adversarial artifact validation.
+
+Retain stopped projects, artifacts and logs. Stop only recorded VM names via `backend.sh 3 old stop SLOT` or `... new stop SLOT`; `backend.sh 3 old list 0`/`new list 0` inspect private registries. The unit owns its workers and the model-only forwarding process; stop that unit by exact name in `observations/units.txt` if interrupted. No bulk prune. Release and snapshot semantics: [microsandbox v0.8.4](https://github.com/superradcompany/microsandbox/releases/tag/v0.8.4), [snapshot guide](https://docs.microsandbox.dev/sandboxes/snapshots), [vsock](https://docs.microsandbox.dev/networking/host-sockets).

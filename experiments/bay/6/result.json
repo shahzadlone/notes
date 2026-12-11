@@ -1,0 +1,37 @@
+{
+  "first": {
+    "launched": 25,
+    "live_observed": 22,
+    "assistant_evidence_postflight": 24,
+    "correct_postflight": 24,
+    "wall_seconds": 303.635,
+    "scope_peak_MiB": 14073.8
+  },
+  "continued": {
+    "launched": 25,
+    "live_observed": 25,
+    "assistant_evidence_postflight": 25,
+    "correct_postflight": 7,
+    "wall_seconds": 155.857,
+    "scope_peak_MiB": 14406.6,
+    "paired_id_matches": 24
+  },
+  "fresh": {
+    "launched": 25,
+    "live_observed": 18,
+    "assistant_evidence_postflight": 18,
+    "correct_postflight": 18,
+    "wall_seconds": 301.773,
+    "scope_peak_MiB": 14079.7
+  },
+  "recovered": {
+    "launched": 25,
+    "live_observed": 25,
+    "assistant_evidence_postflight": 25,
+    "correct_postflight": 7,
+    "wall_seconds": 202.56,
+    "scope_peak_MiB": 14180.2,
+    "paired_id_matches": 25
+  },
+  "clones_checked": 50
+}

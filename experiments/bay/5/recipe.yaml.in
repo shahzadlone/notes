@@ -1,0 +1,16 @@
+hw: {cpus: 1, mem_mib: @MEM@, rootfs_mib: 1100}
+setup:
+  network: {enabled: false}
+  mounts: ["@INPUT@:/bench-input:ro"]
+  run:
+    - tar -xf /bench-input/payload.tar -C /
+    - cp /bench-input/omp /usr/local/bin/omp && chmod 0755 /usr/local/bin/omp
+    - tar xf /bench-input/cxx.tar -C /
+workload:
+  workdir: /home/terri
+  mounts: []
+  network:
+    mode: allowlist
+    hosts: [{name: model.bench, addr: HOST_LOOPBACK}]
+    allow: ["model.bench:28746"]
+  run: exec sleep 2147483647
