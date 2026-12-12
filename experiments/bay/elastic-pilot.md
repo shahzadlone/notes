@@ -44,6 +44,12 @@ One new current-Bay trial on the same 31.3 GiB machine staged and verified all 2
 
 Bay can queue an approved settings channel on explicit projects with one `bay profile-set defra @tools -- gents notes` operation. A scoped loopback test with real Pi 1.9.1, Bay's production project broker, and OMP 19.5.1's authentication gateway got a streaming reply from a **synthetic** account. It rejected a wrong model/account and admin routes; a quota error did not switch billing identities, and revocation took effect. This was an integration test, not a real subscription, new container network policy, subscription refresh test, or permission to read the operator's auth files. See Bay's [network and accounts reference](https://github.com/shahzadlone/bay/blob/main/docs/reference/network.md).
 
+## Does reducing each isolated VM to 384 MiB get to 25?
+
+No pass on the shared desktop. With the same Defra baseline and hard desktop limits, the first guest kernel killed OMP at 359,740 KiB anonymous RSS before Herdr could show a usable agent; the host still reported 21,431 MiB available. Separately, the Pi-image trial crossed the host-wide memory stall threshold (1.49% vs. a 1% stop) during first enrollment, **before Pi launched**. Neither result is a count of how many Pi sessions fit, nor does it imply the host cannot ever run 25. No model calls, no operator accounts. The trials used separate scopes and registries; both shutdown censuses showed their sole VM stopped, with no cleanup errors. Test disks were removed, small evidence files retained. See the [two receipts](https://github.com/shahzadlone/bay/blob/main/tests/e2e/compact-resident-receipt.json) and [reproduction flags](https://github.com/shahzadlone/bay/blob/main/docs/acceptance.md).
+
+For the next comparison, keep the original host watchdog. Isolate **guest sizing** from **desktop contention**: first measure startup, a real turn, and representative tool use in one guest with enough headroom; then use that size for a quiet-host cohort. Don't lower the VM ceiling until OMP fails just to fit a nominal aggregate budget. Don't credit a cloned repo, a shell, or a dead pane as a working agent.
+
 ## Relationship to the previous ranking
 
 - Keep Bay/microsandbox for existing projects and as the verified local VM route. It has stronger tested recovery evidence than either new candidate, but the current release doesn't return writable guest disk blocks on a simple delete/stop. Don't market that as folder-like elasticity.
