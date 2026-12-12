@@ -1,5 +1,7 @@
 # Which tool to use for these 50 projects
 
+**If ordinary-folder disk reclamation, demand-driven RAM and one-time app/account setup are requirements**, see Bay's [revised backend ranking and acceptance plan](https://github.com/shahzadlone/bay/blob/main/docs/design/elastic-workspaces.md). The trials below ranked VM lifecycle and recovery, not those behaviors. Rootless OCI with gVisor was not one of the ten experiments.
+
 **Astra recommendation: prototype Bay on raw microsandbox. If you want an operator-managed VM system now, choose Incus VMs.** Both actually ran the 50-private-project/25-active-agent lifecycle. The recommendation is not “the smallest number in the timing table wins.” It weights preventing host-home access first, independently recoverable private work second, no paid sandbox third, then configurable networking/secret mediation, low operator effort and disposable workers. **No trial proved independent-machine disaster recovery or a complete hostile-agent/vault security policy.**
 
 | Rank for this use | Candidate | Why it belongs here | Principal downside / when to change the choice |
