@@ -18,6 +18,8 @@
 
 The [host baseline](1/RESULTS.md) is a control, not a tenth sandbox. If forced to rank it for preventing home-directory deletion by an auto-approved host agent, it comes last. A clean `$HOME`, a private Herdr socket and a different cwd solve accidental state reuse, **not** same-UID authority.
 
+The [elastic-workspace pilot](elastic-pilot.md) adds rootless Podman with crun and gVisor to the evidence. It distinguishes direct laptop launches from disposable-OS measurements. Do not interpret historical 25/25 recovery as a result under Bay's current desktop-pressure guard.
+
 ## What the independent reviewer chose
 
 After all ten tools had been attempted, Opus 5.5 received an evidence brief (local-only: `REVIEW-INPUT.txt`), not Astra's ranking. Its [unaltered answer](opus-measured-review.md) ranked **Incus, libvirt, microsandbox, Terrarium, microvm.nix, E2B, Cube, agents-sandbox, sbx**. The interrupted Cube wave was known at review time; the later verified 22 replies, 17 salvaged repos and separate one-project cold-restore pass are included in Astra's final assessment above. This was a tool-free review of evidence, not independent replication. Earlier Opus controls critique (local-only: `4/opus-review.txt`).

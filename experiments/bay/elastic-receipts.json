@@ -1,0 +1,269 @@
+{
+  "format": 1,
+  "description": "Bare-host probe inside a new Defra clone, two independent native runs. No OCI workload reached.",
+  "native": [
+    {
+      "event": "sample",
+      "runtime": "native",
+      "stage": "before",
+      "disk_total_bytes": 995907784704,
+      "disk_free_bytes": 891635187712,
+      "disk_available_bytes": 884892708864,
+      "scope_mib": 20,
+      "host_free_disk_mib": 843899,
+      "anon_mib": 18,
+      "file_mib": 0,
+      "shmem_mib": 0
+    },
+    {
+      "event": "sample",
+      "runtime": "native",
+      "stage": "memory-held",
+      "disk_total_bytes": 995907784704,
+      "disk_free_bytes": 891635187712,
+      "disk_available_bytes": 884892708864,
+      "scope_mib": 276,
+      "host_free_disk_mib": 843899,
+      "anon_mib": 274,
+      "file_mib": 0,
+      "shmem_mib": 0
+    },
+    {
+      "event": "sample",
+      "runtime": "native",
+      "stage": "memory-released",
+      "disk_total_bytes": 995907784704,
+      "disk_free_bytes": 891635187712,
+      "disk_available_bytes": 884892708864,
+      "scope_mib": 20,
+      "host_free_disk_mib": 843899,
+      "anon_mib": 18,
+      "file_mib": 0,
+      "shmem_mib": 0
+    },
+    {
+      "event": "sample",
+      "runtime": "native",
+      "stage": "file-written",
+      "disk_total_bytes": 995907784704,
+      "disk_free_bytes": 891635187712,
+      "disk_available_bytes": 884892708864,
+      "open_file": {
+        "size_bytes": 67108864,
+        "allocated_bytes": 67108864,
+        "links": 1
+      },
+      "scope_mib": 85,
+      "host_free_disk_mib": 843899,
+      "anon_mib": 18,
+      "file_mib": 64,
+      "shmem_mib": 0
+    },
+    {
+      "event": "sample",
+      "runtime": "native",
+      "stage": "file-unlinked-open",
+      "disk_total_bytes": 995907784704,
+      "disk_free_bytes": 891635187712,
+      "disk_available_bytes": 884892708864,
+      "open_file": {
+        "size_bytes": 67108864,
+        "allocated_bytes": 67108864,
+        "links": 0
+      },
+      "scope_mib": 85,
+      "host_free_disk_mib": 843899,
+      "anon_mib": 18,
+      "file_mib": 64,
+      "shmem_mib": 0
+    },
+    {
+      "event": "sample",
+      "runtime": "native",
+      "stage": "file-closed",
+      "disk_total_bytes": 995907784704,
+      "disk_free_bytes": 891635187712,
+      "disk_available_bytes": 884892708864,
+      "scope_mib": 21,
+      "host_free_disk_mib": 843899,
+      "anon_mib": 18,
+      "file_mib": 0,
+      "shmem_mib": 0
+    },
+    {
+      "event": "pass",
+      "runtime": "native"
+    }
+  ],
+  "native_timed": [
+    {
+      "t": 0.002,
+      "event": "sample",
+      "runtime": "native",
+      "stage": "before",
+      "disk_total_bytes": 995907784704,
+      "disk_free_bytes": 889671770112,
+      "disk_available_bytes": 882944528384,
+      "scope_mib": 20,
+      "memory_full_avg10": 0.0,
+      "cpu_usage_usec": 73186,
+      "host_free_disk_mib": 842041,
+      "anon_mib": 19,
+      "file_mib": 0,
+      "shmem_mib": 0
+    },
+    {
+      "t": 0.021,
+      "event": "sample",
+      "runtime": "native",
+      "stage": "memory-held",
+      "disk_total_bytes": 995907784704,
+      "disk_free_bytes": 889671770112,
+      "disk_available_bytes": 882944528384,
+      "scope_mib": 277,
+      "memory_full_avg10": 0.0,
+      "cpu_usage_usec": 92234,
+      "host_free_disk_mib": 842041,
+      "anon_mib": 275,
+      "file_mib": 0,
+      "shmem_mib": 0
+    },
+    {
+      "t": 0.022,
+      "event": "sample",
+      "runtime": "native",
+      "stage": "memory-released",
+      "disk_total_bytes": 995907784704,
+      "disk_free_bytes": 889671770112,
+      "disk_available_bytes": 882944528384,
+      "scope_mib": 21,
+      "memory_full_avg10": 0.0,
+      "cpu_usage_usec": 93312,
+      "host_free_disk_mib": 842041,
+      "anon_mib": 19,
+      "file_mib": 0,
+      "shmem_mib": 0
+    },
+    {
+      "t": 0.169,
+      "event": "sample",
+      "runtime": "native",
+      "stage": "file-written",
+      "disk_total_bytes": 995907784704,
+      "disk_free_bytes": 889671770112,
+      "disk_available_bytes": 882944528384,
+      "open_file": {
+        "size_bytes": 67108864,
+        "allocated_bytes": 67108864,
+        "links": 1
+      },
+      "scope_mib": 85,
+      "memory_full_avg10": 0.0,
+      "cpu_usage_usec": 213030,
+      "host_free_disk_mib": 842041,
+      "anon_mib": 19,
+      "file_mib": 64,
+      "shmem_mib": 0
+    },
+    {
+      "t": 0.172,
+      "event": "sample",
+      "runtime": "native",
+      "stage": "file-unlinked-open",
+      "disk_total_bytes": 995907784704,
+      "disk_free_bytes": 889671770112,
+      "disk_available_bytes": 882944528384,
+      "open_file": {
+        "size_bytes": 67108864,
+        "allocated_bytes": 67108864,
+        "links": 0
+      },
+      "scope_mib": 85,
+      "memory_full_avg10": 0.0,
+      "cpu_usage_usec": 213658,
+      "host_free_disk_mib": 842041,
+      "anon_mib": 19,
+      "file_mib": 64,
+      "shmem_mib": 0
+    },
+    {
+      "t": 0.174,
+      "event": "sample",
+      "runtime": "native",
+      "stage": "file-closed",
+      "disk_total_bytes": 995907784704,
+      "disk_free_bytes": 889671770112,
+      "disk_available_bytes": 882944528384,
+      "scope_mib": 21,
+      "memory_full_avg10": 0.0,
+      "cpu_usage_usec": 216061,
+      "host_free_disk_mib": 842041,
+      "anon_mib": 19,
+      "file_mib": 0,
+      "shmem_mib": 0
+    },
+    {
+      "t": 0.175,
+      "event": "pass",
+      "runtime": "native"
+    }
+  ],
+  "qemu_physical_stop": {
+    "psi": 1.22,
+    "available": 19712,
+    "disk": 841990,
+    "scope_free": 2562.21484375,
+    "oom": 0,
+    "scope_oom": 0,
+    "scope_kill": 0
+  },
+  "direct_host": {
+    "podman": "6.2.1",
+    "crun": "1.31",
+    "runsc": "20261207.4",
+    "subids": 65536,
+    "no_new_privileges": 1,
+    "seccomp": 2,
+    "load_exit": {
+      "crun": 125,
+      "runsc": 125
+    },
+    "run_exit": {
+      "crun": 125,
+      "runsc": 125
+    },
+    "diagnostic": "newuidmap: Could not set caps",
+    "oci_workloads_started": 0
+  },
+  "appliance": {
+    "result": "physical-pressure-stop-before-Defra-pilots; no retry; VM stopped",
+    "utc": "2026-12-12T01:46:45Z",
+    "host_at_stop": {
+      "memory_psi_full_avg10": 1.22,
+      "available_mib": 19712,
+      "scope_free_mib": 2562.21484375,
+      "disk_free_mib": 841990,
+      "oom_kills": 0,
+      "scope_oom": 0
+    },
+    "watchdog_summary": {
+      "samples": 201,
+      "min_available_mib": 19122,
+      "min_scope_free_mib": 2557.87890625,
+      "min_disk_mib": 841990
+    },
+    "outer": "KVM, NNP=1, 2 vCPU, 2560 MiB RAM; user scope MemoryMax=4G, MemorySwapMax=0, TasksMax=512; localhost-only SSH, no forwards, no host mounts",
+    "qemu": "Arch qemu-system-x86 11.1.4-1 sha256:d3b28376293adab40bf1493abbdd4fbba80944b9b443fe6edb6b562b27cbac4d; SeaBIOS 1.17.0-2; packages verified against pacman's local database",
+    "base": "Ubuntu minimal 24.04.5 LTS AMD64, kernel 6.8.0-155-generic; ubuntu-24.04-minimal-cloudimg-amd64.img SHA256 998917f30f02a11770923b651ee0b8526b54096b375981b4b3d1fbf232e59b60 verified against https://cloud-images.ubuntu.com/minimal/releases/noble/release/SHA256SUMS (HTTPS, not independent signature)",
+    "packages": {
+      "podman": "4.9.3+ds1-1ubuntu0.2",
+      "crun": "1.14.1-1",
+      "uidmap": "1:4.13+dfsg1-4ubuntu3.2",
+      "conmon": "2.1.10+ds1-1build2",
+      "python": "3.12.3",
+      "runsc": "release-20261207.4 (OCI spec 1.2.1), signed-index package SHA256 a86eeaec925e1e2d642d575c355b0ae5216612c975f6583a1684cf5e77969715"
+    },
+    "guest_preflight": "UID 1001 nonroot, Podman rootless=true, overlay, cgroup v2; unshare uid_map 0:1001:1 + 1:100000:65536; stock subuid/subgid pilot:100000:65536; capped child service 1856 MiB/no swap/448 tasks; one pilot unit only",
+    "cleanup": "No live QEMU scope or SSH listener. Temporary Ubuntu lab including all private keys, checkpoint, base, seed and private QEMU distro files removed; allocated bytes before receipt 1609297920, of which Ubuntu overlay 1227362304 and base 244645888. Earlier nonbooting Debian candidate and overlay also removed; separate allocation not measured. Parent input fixtures, sibling tools, other labs and host settings not changed."
+  }
+}
