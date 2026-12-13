@@ -50,6 +50,10 @@ No pass on the shared desktop. With the same Defra baseline and hard desktop lim
 
 For the next comparison, keep the original host watchdog. Isolate **guest sizing** from **desktop contention**: first measure startup, a real turn, and representative tool use in one guest with enough headroom; then use that size for a quiet-host cohort. Don't lower the VM ceiling until OMP fails just to fit a nominal aggregate budget. Don't credit a cloned repo, a shell, or a dead pane as a working agent.
 
+## Work-first OMP pilot at 640 MiB
+
+The [work-first protocol](https://github.com/shahzadlone/bay/blob/main/docs/acceptance.md#measuring-25-open-project-terminals-before-adding-inference) requires a real local turn and an independent Rust source search before scaling. The first guest rendered OMP but lacked the `oom_kill` counter. The harness stopped with 387,436 KiB guest memory available. The revised console check distinguished that boot log from the preceding 384 MiB kill in offline verification. The next scope was denied at its first sample: host memory `full avg10` 1.43%, host available 16,985 MiB, scope charge 17 MiB, no VM started. This is evidence of host pressure **before any fleet load**, not proof of what caused it. No pilot turn or search completed. The only VM stopped and its disks were removed. Do not infer a capacity from this preflight refusal or retry in a loop. [Receipt](https://github.com/shahzadlone/bay/blob/main/tests/e2e/work-pilot-receipt.json).
+
 ## Relationship to the previous ranking
 
 - Keep Bay/microsandbox for existing projects and as the verified local VM route. It has stronger tested recovery evidence than either new candidate, but the current release doesn't return writable guest disk blocks on a simple delete/stop. Don't market that as folder-like elasticity.
