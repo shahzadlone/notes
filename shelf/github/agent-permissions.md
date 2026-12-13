@@ -1,8 +1,26 @@
 # GitHub agent permissions
 
-**[Open the prefilled GitHub token form](https://github.com/settings/personal-access-tokens/new?name=Repo+agent&expires_in=30&contents=write&issues=write&pull_requests=write&actions=write&workflows=write&discussions=write&merge_queues=write&deployments=write)**
+**[Open the prefilled GitHub token form](https://github.com/settings/personal-access-tokens/new?name=Repo+agent&expires_in=30&actions=write&contents=write&deployments=write&discussions=write&issues=write&merge_queues=write&metadata=read&pages=write&pull_requests=write&repository_creation=write&workflows=write&description=%7C+Actions+%7C+Read+and+write+%7C%0A%7C+Contents+%7C+Read+and+write+%7C%0A%7C+Deployments+%7C+Read+and+write+%7C%0A%7C+Discussions+%7C+Read+and+write+%7C%0A%7C+Issues+%7C+Read+and+write+%7C%0A%7C+Merge+queues+%7C+Read+and+write+%7C%0A%7C+Metadata+%7C+Read+%7C%0A%7C+Pages+%7C+Read+and+write+%7C%0A%7C+Pull+requests+%7C+Read+and+write+%7C%0A%7C+Repository+creation+%7C+Read+and+write+%7C%0A%7C+Workflows+%7C+Write+%7C)**
 
 This reusable link contains **no secret**. It opens a fine-grained personal access token form with a 30-day expiration and the repository permissions below. Opening it does not create a token.
+
+## Token description
+
+The link above includes this description. For a token you create manually, copy the block into **Description**. The text is a label; the form’s permission settings grant access.
+
+```text
+| Actions | Read and write |
+| Contents | Read and write |
+| Deployments | Read and write |
+| Discussions | Read and write |
+| Issues | Read and write |
+| Merge queues | Read and write |
+| Metadata | Read |
+| Pages | Read and write |
+| Pull requests | Read and write |
+| Repository creation | Read and write |
+| Workflows | Write |
+```
 
 ## Repository permissions
 
@@ -16,7 +34,9 @@ This reusable link contains **no secret**. It opens a fine-grained personal acce
 | Deployments | Read and write | View and create deployments and report their status. Environment protection rules still apply. |
 | Discussions | Read and write | Read, post, reply to, and moderate repository Discussions where enabled. |
 | Merge queues | Read and write | Work with merge queues where enabled. Required checks and reviews still apply. |
-| Metadata | Read | Read basic repository information. GitHub includes this automatically. |
+| Metadata | Read | Read basic repository information. GitHub includes this automatically and does not offer write access. |
+| Pages | Read and write | View and manage the repository’s GitHub Pages site and request builds. |
+| Repository creation | Read and write | [Create repositories under the selected owner](https://github.blog/changelog/2026-10-13-github-app-improvements-for-least-privilege-and-management/) without granting Administration access to delete or transfer them. |
 
 ## Before generating
 
