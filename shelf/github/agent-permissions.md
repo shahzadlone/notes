@@ -1,6 +1,6 @@
 # GitHub agent permissions
 
-**[Open the prefilled GitHub token form](https://github.com/settings/personal-access-tokens/new?name=Repo+agent&expires_in=30&contents=write&issues=write&pull_requests=write&actions=write&workflows=write&discussions=write&merge_queues=write)**
+**[Open the prefilled GitHub token form](https://github.com/settings/personal-access-tokens/new?name=Repo+agent&expires_in=30&contents=write&issues=write&pull_requests=write&actions=write&workflows=write&discussions=write&merge_queues=write&deployments=write)**
 
 This reusable link contains **no secret**. It opens a fine-grained personal access token form with a 30-day expiration and the repository permissions below. Opening it does not create a token.
 
@@ -13,6 +13,7 @@ This reusable link contains **no secret**. It opens a fine-grained personal acce
 | Contents | Read and write | Push commits to writable branches, merge eligible PRs, create tags, and publish GitHub Releases and release assets. Does not grant write access to someone else’s fork. |
 | Actions | Read and write | View GitHub Actions runs and logs, and rerun failed jobs. Also permits canceling runs; GitHub has no rerun-only permission. |
 | Workflows | Write | Edit files under `.github/workflows/`. Not needed just to rerun CI. |
+| Deployments | Read and write | View and create deployments and report their status. Environment protection rules still apply. |
 | Discussions | Read and write | Read, post, reply to, and moderate repository Discussions where enabled. |
 | Merge queues | Read and write | Work with merge queues where enabled. Required checks and reviews still apply. |
 | Metadata | Read | Read basic repository information. GitHub includes this automatically. |
