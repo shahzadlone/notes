@@ -11,11 +11,16 @@ Some entries start with a question; others start with a command I know I’ll fo
 
 ## Notebook
 
-**[Bay: private workspaces for coding agents](notes/bay-private-workspaces-for-coding-agents.html)** · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/notes/bay-private-workspaces-for-coding-agents.html)  
-An illustrated product specification told through a working day, with interactive barrier changes, DefraDB sharing, terminal examples and the experiments behind the choices.
-
 **[GitHub token permissions for coding agents](notes/github-token-permissions-for-coding-agents.md)**  
 A reusable token setup for issues, reviews, pushes, and CI. Includes the prefilled GitHub form and a guide to what needs a separate credential.
+
+## Artifacts
+
+**[Bay: private workspaces for coding agents](artifacts/bay-private-workspaces-for-coding-agents.html)** · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/bay-private-workspaces-for-coding-agents.html)  
+An illustrated product specification told through a working day, with interactive barrier changes, DefraDB sharing, terminal examples and the experiments behind the choices.
+
+**[Verification Structure Map](artifacts/verification-structure-map.html)** · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/verification-structure-map.html)  
+An interactive map of where Ephyra and Specular fit alongside fuzzing and Lean proofs, and how to trace a property from its definition to a finding.
 
 ## Experiments
 
