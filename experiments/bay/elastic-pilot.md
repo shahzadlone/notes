@@ -1,5 +1,7 @@
 # Elastic Defra workspaces: keep the operator boundary intact
 
+**Updated question:** how close can a confined workspace get to ordinary folder behavior? Fleet counts below are historical, not the selection rule. The [new workspace contract](https://github.com/shahzadlone/bay/blob/main/docs/design/workspace-contract.md) keeps the barrier replaceable. [Three Linux process trials](https://github.com/shahzadlone/bay/blob/main/docs/design/process-pilot.md) ran two overlapping offline OMP sessions per launcher, each with a nested OMP worker. Direct Bubblewrap + seccomp was offline; Codex and SRT both demonstrated an approved HTTPS request and an explicit proxy refusal. No paid inference, production qualification or universal winner.
+
 Question: can fifty saved projects use ordinary directories for private state, borrow unused RAM, and reach twenty-five **simultaneously live and independently witnessed** OMP sessions without trading away the desktop boundary? This experiment adds two candidates to the [original experiment ledger](DECISION.md). A stopped project, running container, visible OMP terminal, and persisted model reply are four different observations.
 
 ## Direct laptop test
