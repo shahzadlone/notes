@@ -11,8 +11,8 @@ Some entries start with a question; others start with a command I know I’ll fo
 
 ## On the shelf
 
-**[Bay: a day in two workspaces](notes/bay/index.html)** · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/notes/bay/index.html)  
-Why I want a smaller home for each agent, how a workspace could change barriers and what the isolation trials taught me.
+**[Bay: from a lost home directory to a private workspace](notes/bay/index.html)** · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/notes/bay/index.html)  
+An illustrated product specification told through a working day, with interactive barrier changes, DefraDB sharing, terminal examples and the experiments behind the choices.
 
 **[GitHub agent permissions](shelf/github/agent-permissions.md)**  
 A reusable token setup for issues, reviews, pushes, and CI. Includes the prefilled GitHub form and a guide to what needs a separate credential.
