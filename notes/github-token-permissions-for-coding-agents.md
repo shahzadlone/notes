@@ -1,4 +1,4 @@
-# GitHub agent permissions
+# GitHub token permissions for coding agents
 
 **[Open the prefilled GitHub token form](https://github.com/settings/personal-access-tokens/new?name=Repo+agent&expires_in=30&actions=write&contents=write&deployments=write&discussions=write&issues=write&merge_queues=write&metadata=read&pages=write&pull_requests=write&repository_creation=write&workflows=write&description=%7C+Actions+%7C+Read+and+write+%7C%0A%7C+Contents+%7C+Read+and+write+%7C%0A%7C+Deployments+%7C+Read+and+write+%7C%0A%7C+Discussions+%7C+Read+and+write+%7C%0A%7C+Issues+%7C+Read+and+write+%7C%0A%7C+Merge+queues+%7C+Read+and+write+%7C%0A%7C+Metadata+%7C+Read+%7C%0A%7C+Pages+%7C+Read+and+write+%7C%0A%7C+Pull+requests+%7C+Read+and+write+%7C%0A%7C+Repository+creation+%7C+Read+and+write+%7C%0A%7C+Workflows+%7C+Write+%7C)**
 

@@ -9,13 +9,15 @@ A personal notebook for research, experiments, rough ideas, and useful things I 
 
 Some entries start with a question; others start with a command I know I’ll forget. I keep the rough attempts alongside the references worth coming back to.
 
-## On the shelf
+## Notebook
 
-**[Bay: from a lost home directory to a private workspace](notes/bay/index.html)** · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/notes/bay/index.html)  
+**[Bay: private workspaces for coding agents](notes/bay-private-workspaces-for-coding-agents.html)** · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/notes/bay-private-workspaces-for-coding-agents.html)  
 An illustrated product specification told through a working day, with interactive barrier changes, DefraDB sharing, terminal examples and the experiments behind the choices.
 
-**[GitHub agent permissions](shelf/github/agent-permissions.md)**  
+**[GitHub token permissions for coding agents](notes/github-token-permissions-for-coding-agents.md)**  
 A reusable token setup for issues, reviews, pushes, and CI. Includes the prefilled GitHub form and a guide to what needs a separate credential.
+
+## Experiments
 
 **[Bay sandbox experiments](experiments/bay/README.md)**  
 Ten trials comparing isolation, session continuity and recovery for coding agents, with measured results, rerun procedures and links to the separate Bay and Session Map projects.
