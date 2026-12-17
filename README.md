@@ -16,6 +16,10 @@ A reusable token setup for issues, reviews, pushes, and CI. Includes the prefill
 
 ## Artifacts
 
+Each artifact is a **single offline HTML file**. Download just the page you want and open it in a browser. Links to other guides and references are optional.
+
+**[Bay collection](artifacts/bay/)** · [Walkthrough](artifacts/bay/index.html) · [Searchable specification](artifacts/bay/specification.html) · [Programmable Bay](artifacts/bay/stack.html)
+
 **[Bay: private workspaces for coding agents](artifacts/bay-private-workspaces-for-coding-agents.html)** · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/bay-private-workspaces-for-coding-agents.html)  
 An illustrated product specification told through a working day, with interactive barrier changes, DefraDB sharing, terminal examples and the experiments behind the choices.
 
@@ -23,6 +27,13 @@ Three companion field guides: [Dynamic barriers](https://raw.githack.com/shahzad
 
 **[Verification Structure Map](artifacts/verification-structure-map.html)** · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/verification-structure-map.html)  
 An interactive map of where Ephyra and Specular fit alongside fuzzing and Lean proofs, and how to trace a property from its definition to a finding.
+
+### Publishing a new artifact
+
+- Put related pages in `artifacts/<project>/`. Keep existing shared HTML paths working. Each page must stand on its own, even if it belongs to a series.
+- Inline CSS, JavaScript and SVG. Embed raster images, animations, stills, fonts and local data as needed using `data:` URLs or inline data. Include `srcset`, print and reduced-motion alternatives, and anything selected by a play/pause control. Reuse embedded content instead of loading a filename on click.
+- No companion assets, CDN, network request or local server may be required to display or use the page. Keep reusable originals in the source project. Ordinary links to other pages and citations are fine.
+- Before publishing, open each HTML file alone in an empty folder with networking disabled. Check images, interactive controls, pause/resume, reduced motion and the browser console.
 
 ## Experiments
 
