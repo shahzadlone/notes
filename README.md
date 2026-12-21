@@ -18,6 +18,12 @@ A reusable token setup for issues, reviews, pushes, and CI. Includes the prefill
 
 Each artifact is a **single offline HTML file**. Download just the page you want and open it in a browser. Links to other guides and references are optional.
 
+**[Gentrix · desktop engineering](artifacts/gentrix/)** — compare real desktop clients around one Rust terminal runtime. Each report includes its own screenshots and measurements.
+
+- [Three working prototypes](artifacts/gentrix/desktop-prototypes.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop-prototypes.html) — compare Qt Quick, Electron and Rune at the same step. Replay a divider drag and see which drafts survive.
+- [Desktop decision brief](artifacts/gentrix/desktop-brief.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop-brief.html) — the original shortlist and trade-offs.
+- [Desktop lab](artifacts/gentrix/desktop-lab.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop-lab.html) — the underlying browser, terminal, accessibility, workspace and recovery experiments.
+
 **[Bay collection](artifacts/bay/)** · [Walkthrough](artifacts/bay/index.html) · [Searchable specification](artifacts/bay/specification.html) · [Programmable Bay](artifacts/bay/stack.html)
 
 This is the canonical home of the Bay HTML guides. Start with the walkthrough, then try [dynamic barriers](artifacts/bay/bay-dynamic-barriers.html), [WebAssembly tasks](artifacts/bay/bay-wasm.html) or [the portability lab](artifacts/bay/bay-portability-lab.html). For implementation and measured support, see the [Bay technical documentation](https://github.com/sourcenetwork/bay/tree/main/docs).
