@@ -20,6 +20,7 @@ Each artifact is a **single offline HTML file**. Download just the page you want
 
 **[Gentrix · desktop engineering](artifacts/gentrix/)** — compare real desktop clients around one Rust terminal runtime. Each report includes its own screenshots and measurements.
 
+- [Browser boundaries](artifacts/gentrix/desktop-boundaries.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop-boundaries.html) — replay 252 drags and compare what moves, when the pages repaint, and which accessible fields survive a renderer failure.
 - [Three working prototypes](artifacts/gentrix/desktop-prototypes.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop-prototypes.html) — compare Qt Quick, Electron and Rune at the same step. Replay a divider drag and see which drafts survive.
 - [Desktop decision brief](artifacts/gentrix/desktop-brief.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop-brief.html) — the original shortlist and trade-offs.
 - [Desktop lab](artifacts/gentrix/desktop-lab.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop-lab.html) — the underlying browser, terminal, accessibility, workspace and recovery experiments.
