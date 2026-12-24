@@ -20,6 +20,7 @@ Each artifact is a **single offline HTML file**. Download just the page you want
 
 **[Gentrix · desktop engineering](artifacts/gentrix/)** — compare real desktop clients, independent Rust terminal owners and local storage. Each report includes its own screenshots and measurements.
 
+- [One desk, fifteen hosts](artifacts/gentrix/desktop-matrix.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop-matrix.html) — 45 workspace captures, Gents and Pi Roam bridge experiments, concurrent terminals, crash recovery and platform evidence.
 - [Beyond the shell](artifacts/gentrix/desktop-wide.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop-wide.html) — two Gents composers inside five workspace hosts, 15 measured presenters, 19 platform profiles and a local overnight log viewer.
 
 - [Under load](artifacts/gentrix/desktop-fieldwork.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop-fieldwork.html) — replay display loss and compare terminal input, screen readers, browser crashes, Bay transfers and repeated load across all five clients.
