@@ -18,8 +18,10 @@ A reusable token setup for issues, reviews, pushes, and CI. Includes the prefill
 
 Each artifact is a **single offline HTML file**. Download just the page you want and open it in a browser. Links to other guides and references are optional.
 
-**[Gentrix · desktop engineering](artifacts/gentrix/)** — compare real desktop clients around one Rust terminal runtime. Each report includes its own screenshots and measurements.
+**[Gentrix · desktop engineering](artifacts/gentrix/)** — compare real desktop clients, independent Rust terminal owners and local storage. Each report includes its own screenshots and measurements.
 
+- [Beyond the terminal](artifacts/gentrix/desktop-panes.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop-panes.html) — try the selection race, explore Rex’s non-terminal blocks and compare two native viewers over 150,000 rows.
+- [Runtime and desktop experiments](artifacts/gentrix/desktop-next.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop-next.html) — Rust keeper replacement, SQLite and DefraDB.rs crash recovery, GPUI qualification and Qt input adaptations.
 - [Desktop field trials](artifacts/gentrix/desktop-qualification.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop-qualification.html) — native Wayland scale changes, Orca and Pinyin, browser controls, offline upgrades and six interactive pressure traces for Qt, Electron and Rune.
 - [Browser boundaries](artifacts/gentrix/desktop-boundaries.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop-boundaries.html) — replay 252 drags and compare what moves, when the pages repaint, and which accessible fields survive a renderer failure.
 - [Three working prototypes](artifacts/gentrix/desktop-prototypes.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop-prototypes.html) — compare Qt Quick, Electron and Rune at the same step. Replay a divider drag and see which drafts survive.
