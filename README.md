@@ -20,6 +20,8 @@ Each artifact is a **single offline HTML file**. Download just the page you want
 
 **[Gentrix · desktop engineering](artifacts/gentrix/)** — compare real desktop clients, independent Rust terminal owners and local storage. Each report includes its own screenshots and measurements.
 
+- [Under load](artifacts/gentrix/desktop-fieldwork.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop-fieldwork.html) — replay display loss and compare terminal input, screen readers, browser crashes, Bay transfers and repeated load across all five clients.
+
 - [What survives?](artifacts/gentrix/desktop-workflows.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop-workflows.html) — replay exact selections, compare 30 two-window workspaces and follow a verified transfer after a broken connection. Includes five clients, an offline Bay Process Draft and raw events.
 - [Beyond the terminal](artifacts/gentrix/desktop-panes.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop-panes.html) — Rex design notes, a hands-on selection race and a 150,000-row viewer replacement trial across Electron, GPUI, GTK 4, Qt Quick and Rune. No toolkit selected.
 - [Runtime and desktop experiments](artifacts/gentrix/desktop-next.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop-next.html) — Rust keeper replacement, SQLite and DefraDB.rs crash recovery, GPUI qualification and Qt input adaptations.
