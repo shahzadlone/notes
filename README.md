@@ -22,6 +22,8 @@ Download one HTML file and open it offline, or use **Read in a browser**. Each p
 
 These guides describe the design. For implemented features and measured support, see the [Bay technical documentation](https://github.com/sourcenetwork/bay/tree/main/docs).
 
+- [Console interaction study](artifacts/bay/workspaces/bay-workspaces-console.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/bay/workspaces/bay-workspaces-console.html) — Try the mode picker, search a sample workspace library and inspect simulated resource activity without touching your machine.
+
 - [Coding agent walkthrough](artifacts/bay/workspaces/bay-workspaces-coding-agent-walkthrough.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/bay/workspaces/bay-workspaces-coding-agent-walkthrough.html) — Follow one project from its first terminal session to a reviewed change.
 - [Workspace lifecycle specification](artifacts/bay/workspaces/bay-workspaces-lifecycle-specification.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/bay/workspaces/bay-workspaces-lifecycle-specification.html) — Search the design contract for terminals, saved state, permissions and recovery.
 - [Programmable workspaces and the Source Network stack](artifacts/bay/workspaces/bay-workspaces-programmable-source-network-stack.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/bay/workspaces/bay-workspaces-programmable-source-network-stack.html) — Review how an agent’s private edit becomes a verified installation.
