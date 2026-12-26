@@ -65,6 +65,8 @@ These guides describe the design. For implemented features and measured support,
 
 ### [Gentrix · Desktop recovery](artifacts/gentrix/desktop/recovery/)
 
+- [Workspace endurance](artifacts/gentrix/desktop/recovery/gentrix-desktop-recovery-workspace-endurance.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop/recovery/gentrix-desktop-recovery-workspace-endurance.html) — Scrub individual memory and response samples, inspect failed interactions and compare immediate key delivery with a post-focus frame.
+
 - [Session engineering](artifacts/gentrix/desktop/recovery/gentrix-desktop-recovery-session-engineering.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop/recovery/gentrix-desktop-recovery-session-engineering.html) — Start the Rust keeper, inspect a virtual power cut, compare terminal engines and restore 14,796 records in SQLite and DefraDB.rs.
 
 - [Interruptions and undo](artifacts/gentrix/desktop/recovery/gentrix-desktop-recovery-interruptions-and-undo.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop/recovery/gentrix-desktop-recovery-interruptions-and-undo.html) · [Undo a park in flight](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop/recovery/gentrix-desktop-recovery-interruptions-and-undo.html#motion) · [Compare all 15 clients](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop/recovery/gentrix-desktop-recovery-interruptions-and-undo.html#compare) — Replay a gesture across two panes, follow a shortcut between real windows and recover a guest, GPU reader, terminal history or pending review.
