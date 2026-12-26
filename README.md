@@ -44,6 +44,8 @@ These guides describe the design. For implemented features and measured support,
 
 ### [Gentrix · Desktop evaluation](artifacts/gentrix/desktop/evaluation/)
 
+- [Desktop qualification](artifacts/gentrix/desktop/evaluation/gentrix-desktop-evaluation-desktop-qualification.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop/evaluation/gentrix-desktop-evaluation-desktop-qualification.html) — Compare direct and bridged virtual displays, keyboard input, screen-reader speech, interrupted installs and rollback.
+
 - [Toolkit decision brief](artifacts/gentrix/desktop/evaluation/gentrix-desktop-evaluation-toolkit-decision-brief.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop/evaluation/gentrix-desktop-evaluation-toolkit-decision-brief.html) — The original shortlist and trade-offs.
 - [Browser and terminal lab](artifacts/gentrix/desktop/evaluation/gentrix-desktop-evaluation-browser-terminal-lab.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop/evaluation/gentrix-desktop-evaluation-browser-terminal-lab.html) — The underlying browser, terminal, accessibility, workspace and recovery experiments.
 - [Qt, Electron and Rune prototypes](artifacts/gentrix/desktop/evaluation/gentrix-desktop-evaluation-qt-electron-rune-prototypes.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop/evaluation/gentrix-desktop-evaluation-qt-electron-rune-prototypes.html) — Compare Qt Quick, Electron and Rune at the same step. Replay a divider drag and see which drafts survive.
@@ -51,6 +53,8 @@ These guides describe the design. For implemented features and measured support,
 - [Fifteen-host workspace comparison](artifacts/gentrix/desktop/evaluation/gentrix-desktop-evaluation-fifteen-host-comparison.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop/evaluation/gentrix-desktop-evaluation-fifteen-host-comparison.html) — 45 workspace captures, Gents and Pi Roam bridge experiments, concurrent terminals, crash recovery and platform evidence.
 
 ### [Gentrix · Desktop interaction](artifacts/gentrix/desktop/interaction/)
+
+- [Living workspace](artifacts/gentrix/desktop/interaction/gentrix-desktop-interaction-living-workspace.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop/interaction/gentrix-desktop-interaction-living-workspace.html) — Scrub a measured park and return, visit real guest components and compare 60 and 120 Hz offers across 15 desktop candidates plus Qt Quick.
 
 - [Browser pane boundaries](artifacts/gentrix/desktop/interaction/gentrix-desktop-interaction-browser-pane-boundaries.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop/interaction/gentrix-desktop-interaction-browser-pane-boundaries.html) — Replay 252 drags and compare what moves, when the pages repaint, and which accessible fields survive a renderer failure.
 - [Semantic pane selection](artifacts/gentrix/desktop/interaction/gentrix-desktop-interaction-semantic-pane-selection.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop/interaction/gentrix-desktop-interaction-semantic-pane-selection.html) — Rex design notes, a hands-on selection race and a 150,000-row viewer replacement trial across Electron, GPUI, GTK 4, Qt Quick and Rune. No toolkit selected.
@@ -60,6 +64,8 @@ These guides describe the design. For implemented features and measured support,
 - [Display scaling and accessibility](artifacts/gentrix/desktop/interaction/gentrix-desktop-interaction-display-scaling-and-accessibility.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop/interaction/gentrix-desktop-interaction-display-scaling-and-accessibility.html) — Compare 15 clients at fractional scales, inspect real title crops and interrupt a zoom while testing focus events and GPU preview sharing.
 
 ### [Gentrix · Desktop recovery](artifacts/gentrix/desktop/recovery/)
+
+- [Session engineering](artifacts/gentrix/desktop/recovery/gentrix-desktop-recovery-session-engineering.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop/recovery/gentrix-desktop-recovery-session-engineering.html) — Start the Rust keeper, inspect a virtual power cut, compare terminal engines and restore 14,796 records in SQLite and DefraDB.rs.
 
 - [Interruptions and undo](artifacts/gentrix/desktop/recovery/gentrix-desktop-recovery-interruptions-and-undo.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop/recovery/gentrix-desktop-recovery-interruptions-and-undo.html) · [Undo a park in flight](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop/recovery/gentrix-desktop-recovery-interruptions-and-undo.html#motion) · [Compare all 15 clients](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop/recovery/gentrix-desktop-recovery-interruptions-and-undo.html#compare) — Replay a gesture across two panes, follow a shortcut between real windows and recover a guest, GPU reader, terminal history or pending review.
 
