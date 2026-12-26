@@ -44,6 +44,8 @@ These guides describe the design. For implemented features and measured support,
 
 ### [Gentrix · Desktop evaluation](artifacts/gentrix/desktop/evaluation/)
 
+- [Native controls](artifacts/gentrix/desktop/evaluation/gentrix-desktop-evaluation-native-controls.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop/evaluation/gentrix-desktop-evaluation-native-controls.html) — Inspect five workspace states in 16 builds, filter by measured capabilities and follow focus, speech, guest and storage recovery trials.
+
 - [Desktop qualification](artifacts/gentrix/desktop/evaluation/gentrix-desktop-evaluation-desktop-qualification.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop/evaluation/gentrix-desktop-evaluation-desktop-qualification.html) — Compare direct and bridged virtual displays, keyboard input, screen-reader speech, interrupted installs and rollback.
 
 - [Toolkit decision brief](artifacts/gentrix/desktop/evaluation/gentrix-desktop-evaluation-toolkit-decision-brief.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop/evaluation/gentrix-desktop-evaluation-toolkit-decision-brief.html) — The original shortlist and trade-offs.
