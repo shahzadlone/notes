@@ -46,6 +46,8 @@ These guides describe the design. For implemented features and measured support,
 
 - [GUI field guide](artifacts/gentrix/desktop/evaluation/gentrix-desktop-evaluation-gui-field-guide.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop/evaluation/gentrix-desktop-evaluation-gui-field-guide.html) — Start here for the desktop decision, all 16 builds, four product architectures and a guide to the original studies.
 
+- [After a restart](artifacts/gentrix/desktop/recovery/gentrix-desktop-recovery-after-a-restart.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop/recovery/gentrix-desktop-recovery-after-a-restart.html#receipt) — Follow one operation through a host crash, then inspect agent permissions and Unicode terminal history.
+
 - [Session continuity](artifacts/gentrix/desktop/evaluation/gentrix-desktop-evaluation-session-continuity.html) · [Follow the Android experiment](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop/evaluation/gentrix-desktop-evaluation-session-continuity.html#phone) — Compare the next write after Vim exits, a native Gents reader on X11 and Wayland, and an Android note with a missing receipt.
 - [Workspace limits](artifacts/gentrix/desktop/evaluation/gentrix-desktop-evaluation-workspace-limits.html) · [Open the five studies](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop/evaluation/gentrix-desktop-evaluation-workspace-limits.html#terminal) — Check a terminal’s next write after resize, Gents GUI integration, authenticated phone reads, Pinyin and screen reader behavior, GPU composition and DefraDB upgrades.
 
