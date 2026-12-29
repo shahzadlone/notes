@@ -44,6 +44,8 @@ These guides describe the design. For implemented features and measured support,
 
 ### [Gentrix · Desktop evaluation](artifacts/gentrix/desktop/evaluation/)
 
+- [What to build](artifacts/gentrix/desktop/evaluation/gentrix-desktop-evaluation-architecture-decision.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop/evaluation/gentrix-desktop-evaluation-architecture-decision.html) — The desktop recommendation, visible terminal latency, shared agent scheduling, interrupted splits, a mobile return and a verified Bay copy. Includes release limits and the evidence bundle.
+
 - [GUI field guide](artifacts/gentrix/desktop/evaluation/gentrix-desktop-evaluation-gui-field-guide.html) · [Read in a browser](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop/evaluation/gentrix-desktop-evaluation-gui-field-guide.html) — Start here for the desktop decision, all 16 builds, four product architectures and a guide to the original studies.
 
 - [Did it happen twice?](artifacts/gentrix/desktop/recovery/gentrix-desktop-recovery-interrupted-work.html) · [Open the study](https://raw.githack.com/shahzadlone/notes/main/artifacts/gentrix/desktop/recovery/gentrix-desktop-recovery-interrupted-work.html) — Interrupt a tab or split at five points, type beside two busy models, replace a graphical provider and recover an unconfirmed note after an Android browser restart.
